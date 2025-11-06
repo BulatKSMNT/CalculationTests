@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CalculationTests</string>
+    <string name="answer_button">Проверить ответ</string>
+    <string name="end_game">Игра окончена</string>
+    <string name="game_end">Игра окончена</string>
+    <string name="result">У вас %1$d правильно решено, %2$d - не правильно</string>
+    <string name="newGame">Новая игра</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CalculationTests</string>
+    <string name="answer_button">Check answer</string>
+    <string name="end_game">The game is over</string>
+    <string name="game_end">The game is end</string>
+    <string name="result">You have %1$d solved correctly, %2$d is not correct.</string>
+    <string name="newGame">New game</string>
+</resources>
